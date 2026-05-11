@@ -1,0 +1,10 @@
+campaign_id,channel,campaign_name,objective,start_date,end_date,budget_type
+CMP001,Google Ads,Brand - Search,conversions,2024-01-01,2024-03-31,daily
+CMP002,Google Ads,Non-Brand - Search,conversions,2024-01-01,2024-03-31,daily
+CMP003,Google Ads,Retargeting - Display,conversions,2024-01-01,2024-03-31,lifetime
+CMP004,Google Ads,Prospecting - PMax,awareness,2024-01-01,2024-03-31,daily
+CMP005,Meta,Prospecting - TOF,awareness,2024-01-01,2024-03-31,daily
+CMP006,Meta,Retargeting - MOF,conversions,2024-01-01,2024-03-31,daily
+CMP007,Meta,Lookalike - LAL,conversions,2024-01-01,2024-03-31,daily
+CMP008,TikTok,Brand Awareness,awareness,2024-01-01,2024-03-31,daily
+CMP009,TikTok,Product Demo,conversions,2024-01-01,2024-03-31,lifetime
